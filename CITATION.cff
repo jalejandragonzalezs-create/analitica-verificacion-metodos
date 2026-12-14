@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Si usa este software, cítelo con los datos de este archivo."
+type: software
+title: "Analítica · Verificación de métodos: sistema de analítica de datos en Python para la verificación reproducible de métodos de calibración"
+version: v1.0.0
+date-released: 2026-12-14
+authors:
+  - family-names: "Gonzalez Segura"
+    given-names: "Jessica Alejandra"
+    affiliation: "Corporación Unificada Nacional de Educación Superior (CUN)"
+    email: "Jessica.gonzalezseg@cun.edu.co"
+    orcid: "https://orcid.org/0009-0006-4332-5173"
+  - family-names: "Ahumada Caro"
+    given-names: "Juan David"
+    affiliation: "Corporación Unificada Nacional de Educación Superior (CUN)"
+    email: "juan.ahumadac@cun.edu.co"
+    orcid: "https://orcid.org/0009-0004-7559-7398"
+repository-code: "https://github.com/jalejandragonzalezs-create/analitica-verificacion-metodos"
+abstract: "Sistema determinista en Python que estructura los datos de verificación de métodos de calibración, aplica reglas de calidad y selecciona y ejecuta las pruebas estadísticas según los supuestos comprobados, con trazabilidad completa y una aplicación web en Streamlit."
+keywords:
+  - analítica de datos
+  - metrología
+  - verificación de métodos
+  - ISO 5725
+  - ISO/IEC 17025
+  - Python
